@@ -9,7 +9,7 @@ COPY . .
 
 RUN npm run build
 
-FROM node:lts-alpine@sha256:a0b9bf06e4e6193cf7a0f58816cc935ff8c2a908f81e6f1a95432d679c54fbfd
+FROM node:lts-alpine@sha256:5f34ae846dc28d3666d2929d94301a3cf79ca946c36f467525ee869dfb171e33
 
 LABEL org.opencontainers.image.title="Next.js Docker Example" \
       org.opencontainers.image.description="Next.js application containerized with Docker" \
